@@ -8,7 +8,7 @@
 </h3>
 
 <p align="center">
-  <img src="./assets/mascot.png" width="145" alt="My Mascot"/>
+  <img src="fatima-mascot-transparent-Photoroom.png" width="145" alt="My Mascot"/>
 </p>
 
 <p align="center">
