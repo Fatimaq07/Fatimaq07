@@ -1,117 +1,161 @@
- <div align="center">
 
-<table>
-<tr>
-<td width="32%" align="center" valign="middle">
-<img src="YOUR_MASCOT_IMAGE_URL" width="190" alt="Fatima's mascot"/>
-</td>
-<td width="68%" align="left" valign="middle">
+<!-- =============== INTRO =============== -->
 
-# FATIMA QURESHI
+<h1 align="center">Hey there! 👋 I'm Fatima Qureshi</h1>
 
-**Aspiring Software Developer**
+<h3 align="center">
+  <samp>From "What if?" to "It works!" ✨</samp>
+</h3>
 
-`Curious Techie` · `AI Explorer`
+<p align="center">
+  <img src="./assets/mascot.png" width="145" alt="My Mascot"/>
+</p>
 
-</td>
-</tr>
-</table>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2300&pause=650&color=72C7FF&center=true&vCenter=true&width=650&lines=Building+with+Curiosity;Exploring+the+World+of+AI;Creating+Intelligent+Agents;Turning+Ideas+Into+Reality" />
+<p align="center">
+  <b>Btech in AI & Data Science</b>
+  <br/>
+  Full Stack Developer • AI Enthusiast • Problem Solver
+  <br/><br/>
+  Turning ideas into intelligent solutions.
+  <br/>
+  Learning • Building • Experimenting
+</p>
 
 <br/>
 
-<a href="https://github.com/Fatimaq07">GitHub</a>
-&nbsp; ✦ &nbsp;
-<a href="https://fatimaqureshiportfolio-2026.netlify.app/">Portfolio</a>
-&nbsp; ✦ &nbsp;
-<a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+<!-- =============== TECH STACK =============== -->
 
-</div>
+<h2 align="center">⌘ &nbsp; WHAT I WORK WITH</h2>
 
----
+<p align="center"><b>LANGUAGES & DEVELOPMENT</b></p>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1728&height=2&section=header" width="85%"/>
-
-## ABOUT ME
-
-*Curious mind. Creative thinker. Technology enthusiast.*
-
-B.Tech graduate in Artificial Intelligence & Data Science.
-
-Interested in software development, full-stack engineering and the evolving world of artificial intelligence.
-
-Currently exploring how AI agents and LLMs can turn complex ideas into intelligent solutions.
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=800&color=72C7FF&center=true&vCenter=true&width=500&lines=Learn.+Experiment.+Build.+Repeat." />
-
-</div>
-
----
-
-<div align="center">
-
-## THE THINGS I BUILD WITH
-
-*My skills, my playground.*
-
-</div>
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark" height="48" />
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="43" height="43"/>
 </p>
-
-<p align="right">
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="48" />
-</p>
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark" height="48" />
-</p>
-
-<p align="right">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" height="48" />
-</p>
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=tensorflow,docker,git,github&theme=dark" height="48" />
-</p>
-
-<div align="center">
-
-**ARTIFICIAL INTELLIGENCE**
-
-`Machine Learning` · `Deep Learning` · `LLMs`
-
-`LangChain` · `AI Agents` · `Agentic AI`
-
-</div>
-
----
-
-<div align="center">
-
-## CURRENTLY EXPLORING
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2200&pause=700&color=72C7FF&center=true&vCenter=true&width=550&lines=Multi-Agent+Systems;LLM+Applications;Agentic+AI+Workflows;Intelligent+Automation;Full+Stack+Engineering" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1728&height=100&section=footer" width="100%"/>
+<p align="center"><b>DATABASES & TOOLS</b></p>
 
-## BEYOND THE CODE
-
-**I don't just want to use technology.  
-I want to understand it, experiment with it and create with it.**
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="43" height="43"/>
+  &nbsp;&nbsp;
+ 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="43" height="43"/>
+</p>
 
 <br/>
 
-*Stay curious. Think differently. Build endlessly.*
+<!-- =============== AI =============== -->
 
-<img src="YOUR_MASCOT_IMAGE_URL" width="105" alt="Fatima's mascot"/>
 
-### Thanks for visiting! ✦
+<!-- AI & AUTOMATION -->
 
-</div>
+<h2 align="center">✳ AI & AUTOMATION</h2>
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/langchain/1C8DFF" width="30" alt="LangChain"/>
+  &nbsp;&nbsp;
+  
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="30" alt="n8n"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="30" alt="TensorFlow"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="30" alt="Streamlit"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/zapier/FF4F00" width="30" alt="Zapier"/>
+</p>
+
+<!-- CONNECT -->
+
+<h2 align="center">↗ LET'S CONNECT</h2>
+
+<p align="center">
+  <a href="https://github.com/Fatimaq07">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="32" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://twitter.com/resilientfoxx">
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="32" alt="Twitter"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/fatima-qureshi-94a798230/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="32" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.kaggle.com/fatimaqureshi07">
+    <img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="32" alt="Kaggle"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://dribbble.com/fatu07">
+    <img src="https://cdn.simpleicons.org/dribbble/EA4C89" width="32" alt="Dribbble"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://medium.com/@qfatima504">
+    <img src="https://cdn.simpleicons.org/medium/FFFFFF" width="32" alt="Medium"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/profile/qfatima504">
+    <img src="https://cdn.simpleicons.org/hackerrank/2EC866" width="32" alt="HackerRank"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/qfatima504/">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="32" alt="LeetCode"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://discord.gg/fatima7118">
+    <img src="https://cdn.simpleicons.org/discord/5865F2" width="32" alt="Discord"/>
+  </a>
+</p>
+
+
+
+<!-- =============== FOOTER =============== -->
+
+<h3 align="center">
+  <samp>「 Explore What I Build. Discover What I Create. 」</samp>
+</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F3A&height=110&section=footer"/>
+</p>
