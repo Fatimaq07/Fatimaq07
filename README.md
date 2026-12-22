@@ -153,7 +153,7 @@
 <!-- =============== FOOTER =============== -->
 
 <h3 align="center">
-  <samp>「 Explore What I Build. Discover What I Create. 」</samp>
+  <samp>Join My Coding World — Let's Turn Ideas Into Reality!</samp>
 </h3>
 
 <p align="center">
