@@ -1,63 +1,94 @@
-<h1 align="center">✨ Hi 👋, I'm Fatima Qureshi ✨</h1>
+ <div align="center">
 
-<h3 align="center">
-🚀 B.Tech in AI & Data Science | MERN Stack Developer | Creative Frontend Developer
-</h3>
+<img src="YOUR_MASCOT_IMAGE_URL" width="190" alt="Fatima's mascot"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Roboto+Mono&color=00C2FF&size=27&center=true&vCenter=true&width=850&lines=Frontend+Developer+💻;Building+Modern+Web+Experiences+🌐;Exploring+AI+%26+LLMs+🤖;Passionate+About+Creative+UI+✨;Always+Learning+New+Things+📚" />
-</p>
+# ✨ FATIMA QURESHI
 
----
+### Curious Techie | Full Stack Developer | AI Agents Builder
 
-<img align="right" alt="Coding Girl" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+*Curiosity-driven. Code-powered. Building the future with AI.*
 
-# 🌟 About Me
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=700&color=F472B6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+Agents+Builder;Agentic+AI+Explorer;Always+Learning+Always+Building" />
 
-✨ Passionate about creating modern, interactive, and user-friendly web applications.  
-💡 Love building creative frontend experiences with smooth animations and clean UI.  
-🚀 Exploring AI, LLMs, Full Stack Development, and 3D Websites.  
+[![GitHub](https://img.shields.io/badge/GitHub-171321?style=for-the-badge&logo=github&logoColor=F9A8D4)](https://github.com/Fatimaq07)
+[![Portfolio](https://img.shields.io/badge/Portfolio-171321?style=for-the-badge&logo=googlechrome&logoColor=F9A8D4)](https://fatimaqureshiportfolio-2026.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-171321?style=for-the-badge&logo=linkedin&logoColor=F9A8D4)](YOUR_LINKEDIN_URL)
 
-- 🌱 Currently learning **Advanced React, Next.js & AI Integrations**
-- 💻 Building projects using **MERN Stack & Flask**
-- 🎯 Goal: Become a skilled Software Engineer
-- ⚡ Fun fact: I love mixing creativity with code ✨
+![Profile Views](https://komarev.com/ghpvc/?username=Fatimaq07&color=ec4899&style=for-the-badge)
+
+</div>
 
 ---
 
-# 🌐 Connect With Me
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/fatima-qureshi-94a798230" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+## 🌷 ABOUT ME
 
-  <a href="https://github.com/Fatimaq07" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+</div>
 
-  <a href="https://leetcode.com/qfatima504" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black"/>
-  </a>
-</p>
+- 🎓 B.Tech in Artificial Intelligence & Data Science.
+- 💻 Passionate about Full Stack Development.
+- 🤖 Exploring AI Agents, LLMs and Agentic AI.
+- 🧠 Curious about technology and always experimenting.
+- ✨ Turning ideas into real-world solutions.
 
 ---
 
-# 💻 Skills & Technologies
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,react,nodejs,express,firebase,flask,tailwind,mongodb,mysql,cpp,git,github,vscode&theme=dark" />
-</p>
+## 💻 TECH STACK
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Tools-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
-</p>
+### Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js" />
+
+### Frontend & Backend
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,flask" />
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,docker" />
+
+### AI & Agentic AI
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-302033?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-302033?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-302033?style=for-the-badge&logo=tensorflow)
+![LangChain](https://img.shields.io/badge/LangChain-302033?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-302033?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-302033?style=for-the-badge)
+
+</div>
 
 ---
 
-<h3 align="center">✨ Thanks for visiting my profile ✨</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Fatimaq07&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+## 📊 GITHUB STATISTICS
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Fatimaq07&show_icons=true&hide_border=true&bg_color=171321&title_color=F9A8D4&icon_color=C4B5FD&text_color=FCE7F3"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fatimaq07&layout=compact&hide_border=true&bg_color=171321&title_color=F9A8D4&text_color=FCE7F3"/>
+
+<img src="https://streak-stats.demolab.com?user=Fatimaq07&hide_border=true&background=171321&ring=F472B6&fire=C4B5FD&currStreakLabel=F9A8D4&sideLabels=FCE7F3"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 💌 LET'S CONNECT
+
+**Always open to learning, collaborating and building cool things!**
+
+[![GitHub](https://img.shields.io/badge/GitHub-171321?style=for-the-badge&logo=github&logoColor=F9A8D4)](https://github.com/Fatimaq07)
+[![Portfolio](https://img.shields.io/badge/Portfolio-171321?style=for-the-badge&logo=googlechrome&logoColor=F9A8D4)](https://fatimaqureshiportfolio-2026.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-171321?style=for-the-badge&logo=linkedin&logoColor=F9A8D4)](YOUR_LINKEDIN_URL)
+
+*Stay curious. Keep building. Let the work speak.* 💗
+
+<img src="https://brand.github.com/_next/static/media/mona-2026-versions.04329805.png" width="110" alt="Mascot"/>
+
+</div>
